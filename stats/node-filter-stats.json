@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-09T21:45:40Z",
-  "update_reason": "坏节点签名变化 54b2a7710c97311a -> dd792a5c69403723",
-  "bad_signature": "dd792a5c69403723",
+  "updated_at": "2026-12-10T10:00:05Z",
+  "update_reason": "坏节点签名变化 dd792a5c69403723 -> 1ac7ade90ef048b0",
+  "bad_signature": "1ac7ade90ef048b0",
   "dropped_reasons": {
     "拉取失败": 2,
     "重复节点": 70,
-    "延迟测试失败": 131,
-    "速度不足": 15,
+    "延迟测试失败": 144,
+    "速度不足": 32,
     "下载失败": 10
   },
   "dropped_examples": {},
   "quoted_scalars": [],
   "quoted_count": 0,
-  "upstream_total": 386,
-  "kept": 218,
+  "upstream_total": 353,
+  "kept": 164,
   "note": "签名变化 = 上游夹带的非法节点集合变了（新出现了坏节点，或旧的消失了）。重名不计入签名（那只是常规噪音）。"
 }
